@@ -3,7 +3,7 @@ package cn.db117.leetcode.solution40;
 /**
  *4010. 数对的最大强度
  *@since 2026/8/2
- *@author zhangdabing
+ *@author db117
  */
 public class Solution_4010 {
 

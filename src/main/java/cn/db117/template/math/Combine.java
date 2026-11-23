@@ -3,7 +3,7 @@ package cn.db117.template.math;
 /**
  * 组合数学
  *
- * @author zhangdabing
+ * @author db117
  * @since 2024/6/11
  */
 public class Combine {

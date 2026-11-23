@@ -3,7 +3,7 @@ package cn.db117.leetcode.solution40;
 /**
  *4011. 按奇偶比统计子数组 I
  *@since 2026/8/2
- *@author zhangdabing
+ *@author db117
  */
 public class Solution_4011 {
 

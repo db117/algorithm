@@ -52,7 +52,7 @@ import cn.db117.leetcode.util.TreeNode;
  *
  *3997. 统计二叉树中支配节点的数量
  *@since 2026/7/20
- *@author zhangdabing
+ *@author db117
  */
 public class Solution_3997 {
     class Solution {

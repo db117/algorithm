@@ -3,7 +3,7 @@ package cn.db117.leetcode.solution40;
 /**
  *4012. 统计每个班次结束后的未完成任务数
  *@since 2026/8/5
- *@author zhangdabing
+ *@author db117
  */
 public class Solution_4012 {
     public int[] countTasks(int[] tasks, int[] shifts) {

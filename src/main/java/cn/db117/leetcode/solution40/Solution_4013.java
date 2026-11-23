@@ -6,7 +6,7 @@ import java.util.Arrays;
 /**
  *4013. 按奇偶比统计子数组 II
  *@since 2026/8/5
- *@author zhangdabing
+ *@author db117
  */
 public class Solution_4013 {
 

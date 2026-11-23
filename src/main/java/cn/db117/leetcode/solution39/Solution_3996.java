@@ -43,7 +43,7 @@ package cn.db117.leetcode.solution39;
  *3996. 偶数次骑士移动
  *
  *@since 2026/7/20
- *@author zhangdabing
+ *@author db117
  */
 public class Solution_3996 {
     class Solution {

@@ -3,7 +3,7 @@ package cn.db117.leetcode.solution40;
 /**
  *4000. 给定数位和的最大整数
  *@since 2026/7/26
- *@author zhangdabing
+ *@author db117
  */
 public class Solution_4000 {
     class Solution {

@@ -76,7 +76,7 @@ package cn.db117.leetcode.solution39;
  *
  * 3998. 使用子序列排序转换二进制字符串
  *@since 2026/7/20
- *@author zhangdabing
+ *@author db117
  */
 public class Solution_3998 {
 

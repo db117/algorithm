@@ -80,7 +80,7 @@ import java.util.Set;
  *
  * 3999. 字符串变换后的最少分组数
  *@since 2026/7/20
- *@author zhangdabing
+ *@author db117
  */
 public class Solution_3999 {
 

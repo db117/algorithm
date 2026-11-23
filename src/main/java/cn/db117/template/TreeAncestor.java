@@ -9,7 +9,7 @@ import java.util.List;
  * 树上倍增找公共祖先
  *
  *@since 2026/6/12
- *@author zhangdabing
+ *@author db117
  */
 public class TreeAncestor {
     /**
