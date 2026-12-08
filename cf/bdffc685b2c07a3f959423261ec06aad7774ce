@@ -1,0 +1,21 @@
+.gitignore
+  s_88d0029251b9fc::t_c81e0bdc98aa54 67-72
+pyproject.toml
+  s_88d0029251b9fc::t_e7a0223e9a69f9 1-4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "cfbdffc685b2c07a3f959423261ec06aad7774ce",
+  "prompts": {},
+  "sessions": {
+    "s_88d0029251b9fc": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "37b8f629-6edc-4bfd-9ea9-dfa1c15a9627",
+        "model": "unknown"
+      },
+      "human_author": "db117 <z351622948@163.com>"
+    }
+  }
+}
